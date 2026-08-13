@@ -1,0 +1,13 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+data/photos/*
+data/*.db
+data/models/*
+!data/.gitkeep
+!data/photos/.gitkeep
+*.md
+.cursor
+agent-transcripts
